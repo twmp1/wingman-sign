@@ -1,5 +1,41 @@
 @import "@documenso/ui/styles/theme.css";
 
+/* Wingman Sign: Archivo (text), Space Grotesk (brand), Noto Sans Armenian (Armenian script) */
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo-variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo-italic-variable.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-variable.ttf") format("truetype-variations");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Noto Sans Armenian";
+  src: url("/fonts/noto-sans-armenian.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0530-058F, U+FB13-FB17;
+}
+
 /* Inter Variable Fonts */
 @font-face {
   font-family: "Inter";
@@ -70,8 +106,9 @@
   }
 
   :root {
-    --font-sans: "Inter";
-    --font-signature: "Caveat";
-    --font-noto: "Noto Sans", "Noto Sans Korean", "Noto Sans Japanese", "Noto Sans Chinese";
+    --font-sans: "Archivo", "Noto Sans Armenian", "Inter";
+    --font-brand: "Space Grotesk", "Noto Sans Armenian";
+    --font-signature: "Caveat", "Noto Sans Armenian";
+    --font-noto: "Noto Sans", "Noto Sans Armenian", "Noto Sans Korean", "Noto Sans Japanese", "Noto Sans Chinese";
   }
 }

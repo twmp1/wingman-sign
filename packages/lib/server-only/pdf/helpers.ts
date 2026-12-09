@@ -37,6 +37,14 @@ export const ensureFontLibrary = () => {
       ['Noto Sans Korean']: [path.join(fontPath, 'noto-sans-korean.ttf')],
     });
   }
+
+  // Wingman Sign: Armenian names, typed signatures and field text.
+  if (!FontLibrary.has('Noto Sans Armenian')) {
+    // eslint-disable-next-line react-hooks/rules-of-hooks
+    FontLibrary.use({
+      ['Noto Sans Armenian']: [path.join(fontPath, 'noto-sans-armenian.ttf')],
+    });
+  }
 };
 
 type RecipientPlaceholderInfo = {

@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react';
 
 import { cn } from '../../lib/utils';
 
-const SIGNATURE_FONT_FAMILY = 'Caveat';
+const SIGNATURE_FONT_FAMILY = '"Caveat", "Noto Sans Armenian"';
 
 export type SignatureRenderProps = {
   className?: string;

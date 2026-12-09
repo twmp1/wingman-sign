@@ -10,7 +10,6 @@ import { match } from 'ts-pattern';
 import { useEmbedSigningContext } from '~/components/embed/embed-signing-context';
 import { SIGNING_VIEWPORT_OVERLAY_ATTRIBUTE } from '~/utils/scroll-to-signing-field';
 
-import { BrandingLogo } from '../branding-logo';
 import EnvelopeSignerForm from '../envelope-signing/envelope-signer-form';
 import { EnvelopeSignerCompleteDialog } from '../envelope-signing/envelope-signing-complete-dialog';
 import { useRequiredEnvelopeSigningContext } from './envelope-signing-provider';
@@ -113,9 +112,12 @@ export const DocumentSigningMobileWidget = () => {
               {!hidePoweredBy && (
                 <div className="mt-2 inline-block rounded bg-primary px-2 py-1 font-medium text-primary-foreground text-xs opacity-60 hover:opacity-100 lg:hidden">
                   <span>
-                    <Trans>Powered by</Trans>
+                    <Trans>Powered by</Trans> Wingman Sign
                   </span>
-                  <BrandingLogo className="ml-2 inline-block h-[14px]" />
+                  <span className="mx-1.5">·</span>
+                  <a href="https://github.com/twmp1/wingman-sign" target="_blank" rel="noopener" className="underline">
+                    Source code
+                  </a>
                 </div>
               )}
             </div>

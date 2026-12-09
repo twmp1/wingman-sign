@@ -3,6 +3,7 @@ import { setupI18n } from '@lingui/core';
 
 import { APP_I18N_OPTIONS, isValidLanguageCode, SUPPORTED_LANGUAGE_CODES } from '../../constants/i18n';
 import { env } from '../../utils/env';
+import { rebrandMessages } from '../../utils/rebrand';
 import { remember } from '../../utils/remember';
 
 type SupportedLanguages = (typeof SUPPORTED_LANGUAGE_CODES)[number];
@@ -15,7 +16,7 @@ export async function loadCatalog(lang: SupportedLanguages): Promise<{
   const { messages } = await import(`../../translations/${lang}/web.${extension}`);
 
   return {
-    [lang]: messages,
+    [lang]: rebrandMessages(messages),
   };
 }
 
