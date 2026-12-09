@@ -66,7 +66,7 @@ export const TemplateFooter = ({ isDocument = true, reportUrl }: TemplateFooterP
         <Text className="my-8 text-muted-foreground text-sm">
           Wingman Project LLC
           <br />
-          90 Sarmen St, Yerevan, Armenia
+          90/6 Sarmen St, Yerevan, Armenia
           <br />
           <Link href="https://github.com/twmp1/wingman-sign">Source code</Link>
         </Text>
